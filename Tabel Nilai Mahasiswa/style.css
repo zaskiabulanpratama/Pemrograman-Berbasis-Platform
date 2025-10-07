@@ -1,0 +1,35 @@
+body {
+  font-family: "Times New Roman", serif;
+  text-align: center;
+}
+
+h2 {
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  border: 3px double black;
+  width: 70%;
+  margin: 20px auto;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+th {
+  font-weight: bold;
+  background-color: #f7f7f7;
+}
+
+td {
+  font-size: 15px;
+}
+
+thead tr {
+  border-bottom: 2px solid black;
+}
